@@ -1,0 +1,68 @@
+# Vendored runtimes and binaries
+VSCode-win32-x64/
+*.gguf
+
+# Rust build artifacts
+target/
+*.exe
+*.pdb
+*.rmeta
+*.rlib
+
+# Node / Frontend build artifacts & caches
+node_modules/
+dist/
+.svelte-kit/
+*.tsbuildinfo
+.tmp/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist-py/
+build/
+
+# Secrets, keys, and credentials
+.env
+.env.local
+.env.*
+!.env.example
+*.pem
+*.key
+.krone_vault.key
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Generated Tauri schemas
+SharedCore/Hub/src-tauri/gen/schemas/*.json
+Verticals/Code/Enterprise/frontend/src-tauri/gen/schemas/*.json
+Verticals/Code/Individual/App/frontend/src-tauri/gen/schemas/*.json
+Verticals/Finance/frontend/src-tauri/gen/schemas/*.json
+Verticals/Legal/frontend/src-tauri/gen/schemas/*.json
+
+# MCP registries (preserve anchor gitkeep)
+Verticals/Code/Enterprise/frontend/src-tauri/mcp_registry/*
+!Verticals/Code/Enterprise/frontend/src-tauri/mcp_registry/.gitkeep
+Verticals/Code/Individual/App/frontend/src-tauri/mcp_registry/*
+!Verticals/Code/Individual/App/frontend/src-tauri/mcp_registry/.gitkeep
+Verticals/Finance/frontend/src-tauri/mcp_registry/*
+!Verticals/Finance/frontend/src-tauri/mcp_registry/.gitkeep
+Verticals/Legal/frontend/src-tauri/mcp_registry/*
+!Verticals/Legal/frontend/src-tauri/mcp_registry/.gitkeep

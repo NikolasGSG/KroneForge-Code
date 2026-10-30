@@ -1,0 +1,50 @@
+[
+  {
+    "hash": "",
+    "id": "krone/rask-v1-gguf",
+    "isLocal": false,
+    "name": "Krone Rask",
+    "role": "Coder",
+    "scaler": "1.5B",
+    "size": "1.5 GB",
+    "status": "Not Installed",
+    "type": "Fast Assistant",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-GGUF/resolve/main/qwen2.5-coder-1.5b-q4_k_m.gguf"
+  },
+  {
+    "hash": "",
+    "id": "krone/scudo-v1-gguf",
+    "isLocal": false,
+    "name": "Krone Scudo",
+    "role": "Critic",
+    "scaler": "1B",
+    "size": "1.1 GB",
+    "status": "Not Installed",
+    "type": "Security & Defense",
+    "url": "https://huggingface.co/bartowski/Llama-3.2-1B-Instruct-GGUF/resolve/main/Llama-3.2-1B-Instruct-Q4_K_M.gguf"
+  },
+  {
+    "hash": "",
+    "id": "krone/processus-v1-gguf",
+    "isLocal": false,
+    "name": "Krone Processus",
+    "role": "Manager",
+    "scaler": "3B",
+    "size": "3.0 GB",
+    "status": "Not Installed",
+    "type": "Logic & Routing",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-GGUF/resolve/main/qwen2.5-coder-3b-q4_k_m.gguf"
+  },
+  {
+    "hash": "",
+    "id": "krone/tanke-v1-gguf",
+    "isLocal": false,
+    "name": "Krone Tanke",
+    "role": "Architect",
+    "scaler": "3B",
+    "size": "3.2 GB",
+    "status": "Not Installed",
+    "type": "Advanced AI",
+    "url": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/main/Llama-3.2-3B-Instruct-Q4_K_M.gguf"
+  }
+]

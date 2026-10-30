@@ -1,0 +1,16 @@
+{
+  "name": "kroneforge-code-standalone",
+  "private": true,
+  "packageManager": "npm@10.8.2",
+  "workspaces": [
+    "SharedCore/UI",
+    "Verticals/Code/Individual/App/frontend"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=Verticals/Code/Individual/App/frontend run dev",
+    "build:ui": "npm --workspace=SharedCore/UI run build",
+    "build:frontend": "npm --workspace=Verticals/Code/Individual/App/frontend run build",
+    "build": "npm run --workspaces --if-present build",
+    "check": "npm --workspace=Verticals/Code/Individual/App/frontend run check"
+  }
+}

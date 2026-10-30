@@ -1,0 +1,63 @@
+syntax = "proto3";
+
+package krone.ipc;
+
+// The AI Inference Service provided by the core engine (llama.cpp / TensorRT)
+// It is consumed by the Rust LSP and the SvelteKit frontend (via Tauri).
+service AiInferenceService {
+  rpc RequestCompletion (CompletionRequest) returns (CompletionResponse);
+  rpc AgentBountyTask (AgentBountyRequest) returns (stream AgentTaskUpdate);
+  rpc ExecuteLogicGraph (LogicGraphRequest) returns (stream AgentTaskUpdate);
+}
+
+// Data structures for AI completions (used by the IDE/LSP)
+message CompletionRequest {
+  string file_path = 1;
+  string prefix_code = 2;
+  string suffix_code = 3;
+  int32 max_tokens = 4;
+  string current_buffer = 5;
+}
+
+message CompletionResponse {
+  string generated_code = 1;
+  float confidence_score = 2;
+}
+
+// Data structures for Agent tasks
+message AgentBountyRequest {
+  string task_description = 1;
+  string target_directory = 2;
+  string logic_graph = 3;
+}
+
+message LogicGraphRequest {
+  string graph_json = 1;
+  string initial_prompt = 2;
+  string target_directory = 3;
+}
+
+message AgentTaskUpdate {
+  string status_message = 1;
+  int32 progress_percent = 2;
+  bool is_completed = 3;
+  bool is_streaming_token = 4;
+  string agent_name = 5;
+}
+
+// Service for tracking IDE Telemetry offline
+service IdeTelemetryService {
+  rpc RecordActivity (ActivityEvent) returns (ActivityAck);
+}
+
+message ActivityEvent {
+  string event_type = 1;
+  string payload_json = 2;
+  int64 timestamp_ms = 3;
+}
+
+message ActivityAck {
+  bool success = 1;
+}
+
+

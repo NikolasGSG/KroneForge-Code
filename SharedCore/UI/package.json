@@ -1,0 +1,16 @@
+{
+  "name": "krone-ui",
+  "version": "1.0.0",
+  "description": "Shared Svelte 5 Design System and UI Component Suite for KroneForge",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./*"
+  },
+  "peerDependencies": {
+    "svelte": "^5.0.0"
+  },
+  "devDependencies": {
+    "svelte": "^5.55.5"
+  }
+}

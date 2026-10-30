@@ -1,0 +1,26 @@
+# KroneForge AI Engine Core Dependencies
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+cryptography>=42.0.0
+watchdog>=4.0.0
+requests>=2.31.0
+psutil>=5.9.8
+py-cpuinfo>=9.0.0
+gputil>=1.4.0
+networkx>=3.2.1
+
+# Semantic Parsing & Language Tools
+tree-sitter>=0.21.3
+tree-sitter-languages>=1.10.2
+
+# Vector Memory & Embeddings
+chromadb>=0.4.24
+sentence-transformers>=2.5.1
+
+# LLM Inference Runtime
+llama-cpp-python>=0.2.56
+
+# Unix Domain Socket Support (MicroVM API on Linux)
+requests-unixsocket>=0.3.0; platform_system != "Windows"

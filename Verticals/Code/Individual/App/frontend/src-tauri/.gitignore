@@ -1,0 +1,20 @@
+# Cargo build artifacts and executables
+/target/
+target/
+*.exe
+*.pdb
+*.dll
+*.so
+*.dylib
+*.rlib
+*.rmeta
+
+# Tauri v2 generated IPC capability schemas
+/gen/schemas
+gen/schemas/
+
+# Local keys and signing certificates
+*.key
+*.pem
+.env
+.env.*
